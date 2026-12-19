@@ -1,11 +1,7 @@
-# Sonic X (Leapster) | Native PC Fan Port
+# Sonic X (Leapster) | Legacy PC repository
 
-An unofficial fan port for 64-bit Windows by [MrUnemployed](https://gamejolt.com/@mrunemployed). Free to play and not for sale.
+**This repository has been superseded by the [official project repository](https://github.com/IamMrUnemployed/sonic-x-leapster-recomp).**
 
-The port statically recompiles the original ARCompact code. Use the arrow keys to move, Z or Space to jump, the mouse for stylus input, and F11 for fullscreen.
+Please use the [latest v2.0 Windows launcher](https://github.com/IamMrUnemployed/sonic-x-leapster-recomp/releases/latest) instead of the old builds here. Runtime dependencies and the setup process have been updated. Please report any issues in the active repository.
 
-## How to play
-
-Download `Sonic_X_PC_Port_by_mrunemployed.zip` from Releases once the build is posted. Extract the entire ZIP to a folder and run `SonicX.exe`. Keep the extracted files together.
-
-Original game credits: Torus Games and LeapFrog Enterprises, under license from SEGA.
+PC fan port by MrUnemployed.
